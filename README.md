@@ -19,6 +19,7 @@ GeeksforGeeks, and HackerRank.
 - [0167-two-sum-ii-input-array-is-sorted](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/0167-two-sum-ii-input-array-is-sorted)
 - [0075-sort-colors](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/0075-sort-colors)
 - [1201-ugly-number-iii](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1201-ugly-number-iii)
+- [1202-smallest-string-with-swaps](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1202-smallest-string-with-swaps)
 <!-- LEETCODE_END -->
 
 </details>
