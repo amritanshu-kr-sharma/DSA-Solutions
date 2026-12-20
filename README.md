@@ -20,6 +20,7 @@ GeeksforGeeks, and HackerRank.
 - [0075-sort-colors](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/0075-sort-colors)
 - [1201-ugly-number-iii](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1201-ugly-number-iii)
 - [1202-smallest-string-with-swaps](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1202-smallest-string-with-swaps)
+- [2104-sum-of-subarray-ranges](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2104-sum-of-subarray-ranges)
 <!-- LEETCODE_END -->
 
 </details>
