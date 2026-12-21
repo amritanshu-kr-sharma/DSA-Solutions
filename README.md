@@ -21,6 +21,7 @@ GeeksforGeeks, and HackerRank.
 - [1201-ugly-number-iii](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1201-ugly-number-iii)
 - [1202-smallest-string-with-swaps](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1202-smallest-string-with-swaps)
 - [2104-sum-of-subarray-ranges](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2104-sum-of-subarray-ranges)
+- [1662-check-if-two-string-arrays-are-equivalent](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1662-check-if-two-string-arrays-are-equivalent)
 <!-- LEETCODE_END -->
 
 </details>
