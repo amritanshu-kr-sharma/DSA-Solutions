@@ -23,6 +23,7 @@ GeeksforGeeks, and HackerRank.
 - [2104-sum-of-subarray-ranges](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2104-sum-of-subarray-ranges)
 - [1662-check-if-two-string-arrays-are-equivalent](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/1662-check-if-two-string-arrays-are-equivalent)
 - [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3545-minimum-deletions-for-at-most-k-distinct-characters)
+- [2062-count-vowel-substrings-of-a-string](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2062-count-vowel-substrings-of-a-string)
 <!-- LEETCODE_END -->
 
 </details>
