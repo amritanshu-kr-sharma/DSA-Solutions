@@ -41,6 +41,7 @@ GeeksforGeeks, and HackerRank.
 - [count-always-found](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Arrays/count-always-found)
 - [check-if-it-is-possible-to-convert-one-string-into-another-with-given-constraints](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Greedy/check-if-it-is-possible-to-convert-one-string-into-another-with-given-constraints)
 - [bipartite-graph](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Graph/bipartite-graph)
+- [nth-term-in-product-of-previous-k-terms-series](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Dynamic_Programming/nth-term-in-product-of-previous-k-terms-series)
 <!-- GFG_END -->
 
 </details>
