@@ -25,6 +25,7 @@ GeeksforGeeks, and HackerRank.
 - [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3545-minimum-deletions-for-at-most-k-distinct-characters)
 - [2062-count-vowel-substrings-of-a-string](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2062-count-vowel-substrings-of-a-string)
 - [0319-bulb-switcher](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/0319-bulb-switcher)
+- [3842-toggle-light-bulbs](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3842-toggle-light-bulbs)
 <!-- LEETCODE_END -->
 
 </details>
