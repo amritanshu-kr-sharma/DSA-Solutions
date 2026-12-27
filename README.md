@@ -26,6 +26,7 @@ GeeksforGeeks, and HackerRank.
 - [2062-count-vowel-substrings-of-a-string](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2062-count-vowel-substrings-of-a-string)
 - [0319-bulb-switcher](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/0319-bulb-switcher)
 - [3842-toggle-light-bulbs](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3842-toggle-light-bulbs)
+- [3894-traffic-signal-color](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3894-traffic-signal-color)
 <!-- LEETCODE_END -->
 
 </details>
