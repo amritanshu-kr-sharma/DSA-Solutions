@@ -45,6 +45,7 @@ GeeksforGeeks, and HackerRank.
 - [check-if-it-is-possible-to-convert-one-string-into-another-with-given-constraints](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Greedy/check-if-it-is-possible-to-convert-one-string-into-another-with-given-constraints)
 - [bipartite-graph](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Graph/bipartite-graph)
 - [nth-term-in-product-of-previous-k-terms-series](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Dynamic_Programming/nth-term-in-product-of-previous-k-terms-series)
+- [sum-of-subarray-ranges](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Stack/sum-of-subarray-ranges)
 <!-- GFG_END -->
 
 </details>
