@@ -28,6 +28,7 @@ GeeksforGeeks, and HackerRank.
 - [3842-toggle-light-bulbs](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3842-toggle-light-bulbs)
 - [3894-traffic-signal-color](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3894-traffic-signal-color)
 - [3964-minimum-lights-to-illuminate-a-road](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/3964-minimum-lights-to-illuminate-a-road)
+- [2053-kth-distinct-string-in-an-array](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/LeetCode/Solutions/2053-kth-distinct-string-in-an-array)
 <!-- LEETCODE_END -->
 
 </details>
