@@ -49,6 +49,7 @@ GeeksforGeeks, and HackerRank.
 - [nth-term-in-product-of-previous-k-terms-series](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Dynamic_Programming/nth-term-in-product-of-previous-k-terms-series)
 - [sum-of-subarray-ranges](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Stack/sum-of-subarray-ranges)
 - [minimum-subsets-with-distinct-elements](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/General/minimum-subsets-with-distinct-elements)
+- [card-rotation](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Queue/card-rotation)
 <!-- GFG_END -->
 
 </details>
