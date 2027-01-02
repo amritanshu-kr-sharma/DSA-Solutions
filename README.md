@@ -51,6 +51,7 @@ GeeksforGeeks, and HackerRank.
 - [minimum-subsets-with-distinct-elements](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/General/minimum-subsets-with-distinct-elements)
 - [card-rotation](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Queue/card-rotation)
 - [split-into-subsequences](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/Dynamic_Programming/split-into-subsequences)
+- [number-of-subarrays-with-maximum-values-in-given-range](https://github.com/amritanshu-kr-sharma/DSA-Solutions/tree/main/GeeksforGeeks/sliding-window/number-of-subarrays-with-maximum-values-in-given-range)
 <!-- GFG_END -->
 
 </details>
